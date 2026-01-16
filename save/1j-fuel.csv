@@ -1,0 +1,24 @@
+Question,Bonne réponse,Mauvaise réponse 1,Mauvais réponse 2,indice,score
+Quel est le rôle principal d’un objet technique ?,Satisfaire un besoin,Être beau,Être cher,Il a une fonction d’usage,0
+Quelle est la fonction d’usage d’un vélo ?,Permettre de se déplacer,Produire de l’électricité,Transporter de l’eau,À quoi sert-il ?,0
+Quel est le rôle de la chaîne sur un vélo ?,Transmettre le mouvement,Freiner le vélo,Diriger le vélo,Elle relie les pédales à la roue,0
+Quelle énergie utilise une lampe de poche ?,Énergie électrique,Énergie thermique,Énergie musculaire,Elle fonctionne avec des piles,0
+Quelle énergie est stockée dans une pile ?,Énergie chimique,Énergie électrique,Énergie mécanique,Elle est transformée ensuite,0
+Quel composant permet d’ouvrir ou fermer un circuit électrique ?,Un interrupteur,Une pile,Une lampe,Il coupe le courant,0
+Quel est le rôle d’un capteur ?,Mesurer une grandeur,Produire de l’énergie,Stocker des données,Il détecte une information,0
+Quel capteur permet de mesurer la température ?,Un capteur de température,Un capteur de lumière,Un capteur de pression,Il réagit à la chaleur,0
+Quel est le rôle d’un actionneur ?,Réaliser une action,Mesurer une information,Stocker de l’énergie,Il agit sur l’environnement,0
+Quel actionneur produit un mouvement ?,Un moteur,Un capteur,Une résistance,Il tourne ou se déplace,0
+À quoi sert un algorithme ?,Donner des instructions,Stocker de l’énergie,Mesurer une tension,Suite d’actions ordonnées,0
+Quel langage est souvent utilisé pour débuter en programmation ?,Scratch,HTML,Python,Il utilise des blocs,0
+À quoi sert une boucle en programmation ?,Répéter des instructions,Arrêter le programme,Stocker des données,Elle évite les répétitions,0
+À quoi sert une condition en programmation ?,Faire un choix,Répéter une action,Afficher un texte,Si / alors / sinon,0
+Quel composant permet de stocker des données ?,La mémoire,Le processeur,L’écran,Elle conserve l’information,0
+Quel est le rôle du processeur ?,Traiter les informations,Afficher des images,Stocker de l’énergie,C’est le cerveau de l’appareil,0
+Quel réseau permet de se connecter sans fil à Internet ?,Le Wi-Fi,Le Bluetooth,L’Ethernet,Il utilise des ondes,0
+Quel matériau est un bon conducteur électrique ?,Le cuivre,Le plastique,Le bois,Utilisé dans les fils,0
+Quel matériau est un isolant électrique ?,Le plastique,Le cuivre,L’aluminium,Il empêche le courant de passer,0
+Quelle est la principale source d’énergie renouvelable ?,L’énergie solaire,Le pétrole,Le charbon,Elle vient du Soleil,0
+Quel est l’avantage d’une énergie renouvelable ?,Elle ne s’épuise pas,Elle pollue beaucoup,Elle est rare,Elle se renouvelle naturellement,0
+Qu’est-ce qu’un circuit électrique en série ?,Les composants sont alignés,Les composants sont indépendants,Il n’y a pas de courant,Le courant suit un seul chemin,0
+Qu’est-ce qu’un circuit électrique en dérivation ?,Plusieurs chemins pour le courant,Un seul chemin pour le courant,Il n’y a pas de pile,Les branches sont parallèles,0

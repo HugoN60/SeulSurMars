@@ -1,0 +1,24 @@
+Question,Bonne réponse,Mauvaise réponse 1,Mauvais réponse 2,indice,score
+J'ai parcouru 145km en 1h30. Quelle a été ma vitesse moyenne en km/h ? ,967 km/h,976 km/h,679 km/h,Essaies d’utiliser V=D/T,0
+J'ai parcouru 51 200 m en 45min. Quelle a été ma vitesse moyenne en m/min ?,1 138 m/min,1 183 m/min,1 831 m/min,Essaies d’utiliser V=D/T,0
+J'ai roulé durant 1h45. Ma vitesse moyenne était de 110 km/h. Quelle distance ai-je parcourue en kilomètres,1925km,2925km,925km,Essaies d’utiliser V=D/T,0
+J'ai parcouru 2.000m. Ma vitesse moyenne était de 50km/h. Combien de temps ai-je mis pour parcourir ces 2.000m ? ,2 min 24 s,2 min 42 s,4 min 22 s,Essaies d’utiliser V=D/T,0
+J'ai parcouru 1.200 m en 15 min. Quelle était ma vitesse moyenne en m/min ? ,80 m/min,65 m/min,56 m/min,Essaies d’utiliser V=D/T,0
+Soit d la distance t le temps et v la vitesse. Si d = 7km et v = 10km/h à quoi est égal t en heures ? ,0.7h,1.4h,1.0h,Essaies d’utiliser V=D/T,0
+Soit d la distance t le temps et v la vitesse. Si t = 3 h et v = 75 km/h à quoi est égal d en kilomètres ? ,225 km,215 km,235 km,Essaies d’utiliser V=D/T,0
+Soit d la distance t le temps et v la vitesse. Si d = 700 m et v = 7 m/s à quoi est égal t en secondes ? ,100 s,10 s,1000 s,Essaies d’utiliser V=D/T,0
+Soit d la distance t le temps et v la vitesse. Si v = 100 km/h et t = 3000s à quoi est égal d en m ?,83 333m,833 000 m,833 m,Essaies d’utiliser V=D/T,0
+Soit d la distance t le temps et v la vitesse. Si t = 200 s et d = 3 km à quoi est égal v en m/h ? ,54 00 m/h,54 200 m/h,54 00 h/m,Essaies d’utiliser V=D/T,0
+Soit d la distance t le temps et v la vitesse. Si t = 20 min et d = 100m à quoi est égal v en m/s ?,0.083 m/s,0.83 m/s,0.38 m/s,Essaies d’utiliser V=D/T,0
+Soit d la distance t le temps et v la vitesse. Si v = 81 km/h et d = 300 km à quoi est égal t en minutes ?,222.2 minutes,111.1minutes,333.3 minutes,Essaies d’utiliser V=D/T,0
+v = 98 m/s. A quoi est égal v en km/h ?,352.8 km/h,532.8 km/h,325.8 km/h,Essaies d’utiliser V=D/T,0
+v = 70km/h. A quoi est égal v en m/s ?,19.4m/s,20.1 m/s,18.6 m/s,Essaies d’utiliser V=D/T,0
+Résoudre : 5 + x = 12,x = 7,x = 17,x = 2,Essaies d’isoler x,0
+Résoudre : 12 + x = 2,X = -10,X = 14 ,X = 6,Essaies d’isoler x,1
+Résoudre x + 8 = 2,X = - 6,X = 6,X = 10,Essaies d’isoler x,0
+Résoudre x – 7 = -5,X = 2,X = 12,X = -12,Essaies d’isoler x,0
+Résoudre -3x = -9,X = 3,X  = -3,X = -6,Essaies d’isoler x,0
+Résoudre x/4 = -10,X = -40,X = 2,X = -2,Essaies d’isoler x,0
+Résoudre -6x -4 = -16,X = 2,X = -2,X = -3,Essaies d’isoler x,0
+On ajoute -7 à un nombre puis on le divise par -2. On trouve -7. Quel est le nombre de départ ?,21,7,-21,Tu pourrais l’écrire sous forme d’équation,0
+Soit y = -3x - 4. Quel est le coefficient directeur?,-3,-4,3,a est le coefficient directeur de y = ax + b,0
